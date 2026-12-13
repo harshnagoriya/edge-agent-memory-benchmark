@@ -1,0 +1,8 @@
+claim,source_key,source_locator,verified_scope,caution
+6.5 GB DRAM; 0.2 GB transferred; 87 ms I/O per token,flash,Table 2 final configuration,OPT-6.7B 16-bit; M1 Max,I/O time is not full agent latency
+8 GiB RAM; 15 W configured limit,edgerag,Experimental setup and Table 3,Jetson Orin Nano; Sheared-LLaMA-2.7B,Capacity and configured limit; not measured peak footprint or joules
+5.01 s / 24.71 J / 56.5% versus 6.79 s / 32.72 J / 55.4%,mobilerag,Table 5 SQuAD Qwen2.5-0.5B row,Galaxy S24 Exynos 2400; 8 GB; MobileRAG versus naive RAG,Paper labels joule column Power(J); interpreted dimensionally as energy
+15736 ms cold versus 577 ms disk-restored TTFT,persistentkv,Results: Gemma-3-12B 4K prefix experiment,M4 Pro 24 GB; Q4 weights/KV; batch 1 streaming; six runs; 64 output tokens,Single device; cache reuse; does not establish semantic retention
+24/19 GB and 16/11 GB device/application-available RAM,powerinfer2,Table 3,OnePlus 12 and OnePlus Ace 2,Available capacity is not a measured model footprint
+512 MiB and additional 128 MiB,survey,Equation 3 worked example,B=1 L=32 T=4096 Hkv=8 d=128 b=2; additional 1024 tokens,Illustrative arithmetic; tensor term excludes metadata
+2/3 then 3/3 acknowledged invalidation coverage,survey,Section VII-D worked trace,Three stipulated derivatives; two then three acknowledgements,Illustrative arithmetic; not an experiment or measured security result

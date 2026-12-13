@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Cite the article and include the repository commit used for the companion analysis."
+title: "Edge agent memory accounting and review data"
+type: software
+authors:
+  - family-names: Nagoriya
+    given-names: Harsh Sanjaykumar
+repository-code: "https://github.com/harshnagoriya/edge-agent-memory-benchmark"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Nagoriya
+      given-names: Harsh Sanjaykumar
+  title: "Memory-Augmented LLM Agents at the Edge: A Survey of Memory Operations, Placement, and Resource Trade-Offs"
+  journal: "Journal of Network and Information Security"
+  volume: 14
+  issue: 2
+  year: 2026
+  start: 1
+  end: 17
+  doi: "10.21863/jnis/2026.14.2.001"

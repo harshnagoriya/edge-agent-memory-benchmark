@@ -1,0 +1,7 @@
+Date,Route,Exact query,Outcome
+2026-09-29,Web search,"""PERSIST"" ""70248"" pdf",Full-text availability check; unrelated numerical-ID hits discarded
+2026-09-29,Web search,"""LLM-Based Agents on the Edge"" ""Agrawal"" memory taxonomy",Primary IJCAI record located
+2026-09-29,Web search,"""Enabling Agentic AI across"" ""2026F0210""",Primary proceedings record located
+2026-09-29,Web search,"""PERSIST: Threat Modeling Memory-Persistent"" full text",Publisher record confirmed; full text not obtained
+2026-09-29,Web search,"site.arxiv.org ""MobileRAG"" ""2507.01079""",Verification query; existing downloaded source used
+2026-09-29,Web search,"site.arxiv.org ""Agent Memory Below the Prompt""",arXiv record located; inspected version retained

@@ -1,0 +1,47 @@
+key,model,hardware,model_size,quantization,ram,storage,latency,energy,task_metrics,evidence_locator
+memgpt,GPT-4; GPT-4 Turbo; GPT-3.5 variants in experiments,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,Conversational consistency/engagement; document QA and nested key-value retrieval,Sections 2-4; conversational and document QA experiments; model comparison
+generative,NE,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,NE,Abstract plus selected method/evaluation sections
+reflexion,NE,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,NE,Abstract plus selected method/evaluation sections
+memorybank,NE,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,NE,Abstract plus selected method/evaluation sections
+voyager,NE,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,NE,Abstract plus selected method/evaluation sections
+amem,GPT models; Qwen2.5 1.5B/3B; Llama 3.2 1B/3B; additional appendix models,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,F1; BLEU-1; retrieval-token count; appendix metrics,Sections 4.1-4.2; Table 1; appendix configuration notes
+mem0,gpt-4o-mini for selected comparison configurations,NE,NE,NE,NE,NE,Source Table 2 reports search/total latency; query measurements exclude full lifetime write maintenance,NR: device joules per completed memory-agent task in inspected sections,F1; BLEU-1; LLM-as-judge; token consumption; search and total latency,Sections 3.1-3.3; Tables 1-2; appendix baselines
+hipporag,GPT-3.5-turbo-1106; Contriever or ColBERTv2 retrieval,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,Retrieval recall at k; QA evaluation; setup-specific cost comparisons,Section 3.2 setup; Section 4; Tables 2-4
+longmemeval,Llama 3 70B Instruct default for memory-pipeline analysis; additional readers evaluated,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,QA accuracy with model-based evaluation; separate retrieval analysis,Dataset construction; Section 4 memory pipeline; experimental setup and evaluation appendix
+locomo,NE,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,Task-specific QA and generation metrics; not device lifetime energy,Table 1; Sections 3-4; limitations
+coala,NE,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,NE,Abstract plus selected method/evaluation sections
+rag,NE,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,NE,Abstract plus selected method/evaluation sections
+llmlingua,NE,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,NE,Abstract plus selected method/evaluation sections
+readagent,NE,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,NE,Abstract plus selected method/evaluation sections
+kivi,NE,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,NE,Abstract plus selected method/evaluation sections
+h2o,NE,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,NE,Abstract plus selected method/evaluation sections
+streaming,NE,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,NE,Abstract plus selected method/evaluation sections
+paged,NE,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,NE,Abstract plus selected method/evaluation sections
+awq,NE,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,NE,Abstract plus selected method/evaluation sections
+mobilellm,NE,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,NE,Abstract plus selected method/evaluation sections
+melt,TinyLlama; Zephyr; Mistral; Gemma; Llama2,Galaxy S23; Pixel6a; iPhone14 Pro; iPhone SE; Jetson Orin AGX/Nano,1.1B to 13B listed; not all models run on all devices,runtime-dependent group quantization/GPTQ/k-quants,NE,NE,NE,measured with device-farm instrumentation; no pooled value extracted,NE,Tables 1-3; Secs. 4-6
+powerinfer2,Bamboo and TurboSparse model variants,OnePlus 12 24 GB physical/19 GB app-available; OnePlus Ace 2 16/11 GB,NE,FP16/INT4 configurations; model-dependent,NE,NE,NE,Table 8 reports J/token; not transcribed as no complete row-specific model/setup binding was verified,NE,Table 3; Sec. 7.7; Table 8
+flash,OPT-6.7B,M1 Max (Table 2),6.7B,16-bit (Table 2),6.5 GB DRAM in final Table 2 row,0.2 GB transferred per token in final Table 2 row; corpus storage NR,87 ms I/O per token; Table 2; not end-to-end latency,NR: device joules per completed memory-agent task in inspected sections,NE,Sec. 4 and Table 2
+edgerag,Sheared-LLaMA-2.7B; gte-base-en-v1.5,Jetson Orin Nano; 8 GiB LPDDR5; 512 GB SD card,2.7B generator; 768-dimensional embeddings,NE,8 GiB device capacity; not process peak,NE,NE,NR: device joules per completed memory-agent task in inspected sections,NE,Sec. 6.1; Tables 2 and 3
+mobilerag,Qwen2.5-0.5B/1.5B; DeepSeek-R1-1.5B; GTE-Small,Galaxy S24; Exynos 2400; Android 14,0.5B/1.5B generators; about 33M embedding model,NE,8 GB device capacity,NE,"SQuAD Qwen2.5-0.5B: TTFT 5.01 s (MobileRAG), 6.79 s (Naive-RAG)","same setup: 24.71 J/query vs 32.72 J/query; source column says Power(J), interpreted dimensionally as energy",same setup: accuracy 56.5% vs 55.4%,Secs. 5.1 and 5.3; Tables 4 and 5
+persistentkv,Gemma 3 12B; DeepSeek-Coder-V2-Lite 16B; Llama3.1 8B,Apple MacBook Pro M4 Pro; 24 GB unified memory,12B/16B/8B,Q4 weights and Q4 KV,24 GB capacity; 10.2 GB author-assumed KV budget,NE,"Gemma 3 12B, 4K prompt, batch 1, streamed: cold 15736 ms, warm disk restore 577 ms; median 6 passes; 64 generated tokens",NR: device joules per completed memory-agent task in inspected sections,NE,Sec. 4.1; Table 3; Sec. 5.6
+mobileragagent,NE,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,NE,Abstract plus selected method/evaluation sections
+budget,NE,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,NE,Abstract plus selected method/evaluation sections
+memgen,NE,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,NE,Abstract plus selected method/evaluation sections
+memoryr1,NE,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,NE,Abstract plus selected method/evaluation sections
+jarvis,NE,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,NE,Abstract plus selected method/evaluation sections
+agentpoison,NE,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,NE,Abstract plus selected method/evaluation sections
+inversion,NE,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,NE,Abstract plus selected method/evaluation sections
+poisonedrag,NE,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,NE,Abstract plus selected method/evaluation sections
+faiss,NE,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,NE,Abstract plus selected method/evaluation sections
+diskann,NE,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,NE,Abstract plus selected method/evaluation sections
+zhangsurvey,NE,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,NE,Abstract plus selected method/evaluation sections
+zhengsurvey,NE,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,NE,Abstract plus selected method/evaluation sections
+husurvey,NE,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,NE,Abstract plus selected method/evaluation sections
+storagesurvey,NE,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,NE,Abstract plus selected method/evaluation sections
+ragsurvey,NE,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,NE,Abstract plus selected method/evaluation sections
+sustained,Qwen2.5-1.5B,Pi5/Hailo-10H; Galaxy S24 Ultra; iPhone16 Pro; RTX4050 laptop,1.5B,4-bit; platform-dependent implementation,NE,NE,NE,NE,NE,Abstract; experimental setup; limitations
+edgesurvey,NE,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,NE,Abstract plus selected method/evaluation sections
+roadmap,NE,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,NE,Abstract plus selected method/evaluation sections
+memtier,Qwen2.5-7B reader; DeepSeek-V4-Flash offline fact extractor in inspected v3,Reader evaluated with a 6 GB GPU,7B reader,NE,6 GB GPU capacity; not full pipeline peak RAM,NE,NE,NR: device joules per completed memory-agent task in inspected sections,LongMemEval-S soft exact-match accuracy 0.382 vs question-only 0.050; protocol differs from original benchmark,Sections 3-4; Table 2; Appendix D; inspected preprint v3
+persist,NE,NE,NE,NE,NE,NE,NE,NR: device joules per completed memory-agent task in inspected sections,NE,Publisher abstract rechecked 29 September 2026; full-text link redirects to abstract

@@ -1,0 +1,29 @@
+{
+  "acknowledged": [
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      3
+    ]
+  ],
+  "depth": {
+    "Abstract-only": 1,
+    "Deep extraction": 13,
+    "Focused full-text inspection": 32
+  },
+  "example_first_saving": 11,
+  "extra_1024_mib": 128,
+  "kv_4096_mib": 512,
+  "screening": {
+    "excluded": 7,
+    "retained": 46
+  },
+  "versions": {
+    "Peer reviewed": 28,
+    "Preprint": 17,
+    "Published invited contribution": 1
+  }
+}

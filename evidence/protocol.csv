@@ -1,0 +1,23 @@
+Item,Definition
+Review type,Structured purposive literature review; not exhaustive systematic review
+Corpus cutoff,2026-09-27; targeted verification on 2026-09-29 did not enlarge the corpus
+Coverage,Initial public versions 2017 through cutoff
+Raw retrieval yield,Not retained; cannot reconstruct a PRISMA identification count
+Removed duplicate count,Not retained; versions grouped by stable ID and normalized title/first author
+Register,53 distinct paper-level candidates; 46 retained; 7 excluded; not all raw web hits
+Access,45 retained full texts inspected; 1 publisher-abstract-only record
+Extraction,13 detailed mechanism/setup extractions; 32 focused full-text inspections; 1 abstract-only
+Coding,One AI-assisted workflow; no independent double screening or measured inter-rater agreement
+Ambiguity,Revisit method/setup; allow multiple codes; use NE for unresolved extraction; do not infer deployment from mobile application labels
+Missing values,NR: specified quantity not reported in inspected material. NE: not extracted or established. Neither means zero.
+Query history,"Original query families are documented; complete exact original query sequence was not retained. Verification queries are an actual dated log, not a reconstructed original search."
+Query families,Agent/persistent/episodic memory; edge/mobile LLM; RAG/vector search; KV compression/persistence; hybrid placement; memory benchmarks; poisoning/inversion; closest surveys
+Sources,"Web-mediated discovery; primary records via arXiv, ACL, PMLR, NeurIPS/OpenReview, ACM, IJCAI, USENIX, journal publishers"
+Eligibility,"Verified research record; directly relevant persistent-memory or constrained-deployment mechanism, or necessary supporting comparison"
+Exclusion,Hardware-only scope; bounded representative selection; insufficient relevance/access. See Register for individual reasons.
+Snowballing,Selective backward chaining from memory surveys and constrained RAG; forward-oriented title searches; no exhaustive cited-by traversal
+Version rule,Inspect version recorded by stable URL/hash. Do not silently substitute later journal versions.
+Numerical extraction,"Keep hardware, model, precision, workload, baseline, metric and boundary together. No pooled ranking."
+Reproduction,No surveyed implementation or claimed measured performance was reproduced
+Source hashes,Hashes identify inspected PDFs where available; source PDFs are not redistributed
+Supplement anonymity,No author identity or prior reviewer form is included in this supplement
