@@ -2,6 +2,8 @@
 
 [![Verify research artifacts](https://github.com/harshnagoriya/edge-agent-memory-benchmark/actions/workflows/verify.yml/badge.svg)](https://github.com/harshnagoriya/edge-agent-memory-benchmark/actions/workflows/verify.yml)
 
+[**Read the PDF**](https://github.com/harshnagoriya/harshnagoriya.github.io/blob/73322edcddd217408ed204db5e137e48378f95ed/assets/papers/memory-augmented-llm-agents-2026.pdf) · [Journal record](https://www.publishingindia.com/archive/jnis/memory-augmented-llm-agents-at-the-edge-a-survey-of-memory-operations-placement-and-resource-trade-offs) · [DOI](https://doi.org/10.21863/jnis/2026.14.2.001) · [BibTeX](paper/citation.bib) · [Paper and code](paper/README.md)
+
 How much memory does a longer context need? What happens to invalidation coverage when a cloud replica goes offline? This companion to [Memory-Augmented LLM Agents at the Edge](https://doi.org/10.21863/jnis/2026.14.2.001) includes the review evidence and runnable calculations for both questions.
 
 Harsh Sanjaykumar Nagoriya, *Journal of Network and Information Security* 14(2), 1–17 (2026).
